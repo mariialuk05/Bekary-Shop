@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bakery — Freshly Baked</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+
+  <!-- Top info bar -->
+  <div class="topbar">
+    <div class="container topbar-row">
+      <span>Open 7:00–18:00</span>
+      <span>(555) 123-4567</span>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container header-row">
+      <a class="brand" href="#home">BAKERY</a>
+
+      <input id="nav" type="checkbox" />
+      <label class="burger" for="nav"><span></span><span></span><span></span></label>
+
+      <nav class="nav">
+        <a href="#home" class="active">Home</a>
+        <a href="#why">Why Us</a>
+        <a href="#menu">Menu</a>
+        <a href="#visit">Visit</a>
+        <a href="#contact">Contact</a>
+        <a href="#menu" class="btn small bubble">Order Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO WITH BACKGROUND + IMAGE -->
+  <section id="home" class="hero section-reveal">
+    <div class="hero-overlay">
+      <div class="container hero-content">
+        <div class="hero-text">
+          <p class="eyebrow">HAND-CRAFTED • BAKED DAILY</p>
+          <h1>Freshly Baked,<br> Just for You!</h1>
+          <p class="sub">
+            Buttery croissants, sweet pastries, and custom cakes made each morning with real ingredients.
+          </p>
+          <a href="#menu" class="btn bubble">Order Now</a>
+        </div>
+
+        <!-- 👇 Added Hero Image beside the text -->
+        <div class="hero-image">
+          <img src="crossant.jpeg"
+               alt="Freshly baked croissants on a tray" />
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">▼</div>
+  </section>
+
+  <!-- WHY CHOOSE US — PHOTO CARDS WITH GLASS OVERLAYS -->
+  <section id="why" class="why section-reveal">
+    <div class="container">
+      <h2>Why Choose Us?</h2>
+      <p class="lede">Not just boxes with text — hover the cards ✨</p>
+
+      <div class="photo-cards">
+        <article class="photo-card" style="--bg:url('https://images.unsplash.com/photo-1608198093002-ad4e005484ec?q=80&w=1600&auto=format&fit=crop');">
+          <div class="glass">
+            <h3>Artisan Breads</h3>
+            <p>Slow-fermented loaves with crackly crusts &amp; tender crumbs.</p>
+            <a class="btn ghost bubble" href="#menu">View Bread</a>
+          </div>
+        </article>
+
+        <article class="photo-card" style="--bg:url('https://images.unsplash.com/photo-1495147466023-ac5c588e2e94?q=80&w=1600&auto=format&fit=crop');">
+          <div class="glass">
+            <h3>Sweet Pastries</h3>
+            <p>Buttery layers, seasonal fruit, and just-right sweetness.</p>
+            <a class="btn ghost bubble" href="#menu">View Pastry</a>
+          </div>
+        </article>
+
+        <article class="photo-card" style="--bg:url('cake.jpeg');">
+          <div class="glass">
+            <h3>Custom Cakes</h3>
+            <p>Designed with you for birthdays, weddings &amp; big days.</p>
+            <a class="btn ghost bubble" href="#menu">View Cakes</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU — simple gallery -->
+<!-- MENU — card layout with images + prices -->
+<section id="menu" class="menu section-reveal">
+    <div class="container">
+      <div class="menu-header">
+        <h2>Menu Highlights</h2>
+        <p class="menu-sub">Fresh out of the oven—best sellers you shouldn’t miss.</p>
+      </div>
+  
+      <div class="menu-cards">
+        <!-- 1 -->
+        <article class="menu-card">
+          <div class="thumb">
+            <img src="cinamon.jpeg" alt="Cinnamon rolls" />
+            <span class="badge">$3.50</span>
+          </div>
+          <div class="meta">
+            <h3>Cinnamon Rolls</h3>
+            <p class="desc">Soft swirl, vanilla glaze.</p>
+          </div>
+        </article>
+  
+        <!-- 2 -->
+        <article class="menu-card">
+          <div class="thumb">
+            <img src="bread.jpeg" alt="Artisan sourdough bread" />
+            <span class="badge">$5.80</span>
+          </div>
+          <div class="meta">
+            <h3>Artisan Sourdough</h3>
+            <p class="desc">Crackly crust, tender crumb.</p>
+          </div>
+        </article>
+  
+        <!-- 3 -->
+        <article class="menu-card">
+          <div class="thumb">
+            <img src="cupcakes.jpeg" alt="Assorted cupcakes" />
+            <span class="badge">$2.90</span>
+          </div>
+          <div class="meta">
+            <h3>Assorted Cupcakes</h3>
+            <p class="desc">Chocolate, vanilla, red velvet.</p>
+          </div>
+        </article>
+  
+        <!-- 4 -->
+        <article class="menu-card">
+          <div class="thumb">
+            <img src="tiramisu.jpeg" alt="Tiramisu slice" />
+            <span class="badge">$4.60</span>
+          </div>
+          <div class="meta">
+            <h3>Tiramisu Slice</h3>
+            <p class="desc">Espresso-soaked &amp; creamy.</p>
+          </div>
+        </article>
+      </div>
+  
+      <div class="menu-cta">
+        <a href="#contact" class="btn bubble">Ask for Full Menu</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISIT — SECTION WITH PICTURE BACKGROUND -->
+
+
+  
+  <section id="visit" class="visit section-reveal">
+    <div class="visit-bg" aria-hidden="true"></div>
+    <div class="container visit-content">
+      <div class="visit-card">
+        <h2>Visit Us Today</h2>
+        <p>Drop by for warm bakes, rich coffee, and the smell of butter in the air.</p>
+        <ul>
+          <li>Open daily • 7:00am – 6:00pm</li>
+          <li>123 Baker Street, Sweet City</li>
+          <li>(555) 123-4567</li>
+        </ul>
+        <a class="btn bubble" href="https://maps.google.com/?q=123%20Baker%20Street">Get Directions</a>
+      </div>
+    
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact section-reveal">
+    <div class="container contact-grid">
+      <div>
+        <h2>Contact</h2>
+        <p class="muted">Questions or custom cake ideas? Send us a note.</p>
+        <form class="contact-form" action="#" method="post">
+          <input type="text" name="name" placeholder="Your name" required>
+          <input type="email" name="email" placeholder="Email address" required>
+          <textarea name="message" rows="5" placeholder="Message"></textarea>
+          <button class="btn bubble" type="submit">Send</button>
+        </form>
+      </div>
+      <div class="contact-side">
+        <div class="contact-photo"></div>
+        <p><strong>Store</strong><br>123 Baker Street, Sweet City</p>
+        <p><strong>Phone</strong><br>(555) 123-4567</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-row">
+      <div>
+        <a class="brand brand--light" href="#home">BAKERY</a>
+        <p>© <span id="y"></span> Bakery Co.</p>
+      </div>
+      <form class="signup" action="#" method="post">
+        <label for="email">Get sweet news</label>
+        <div class="sign-row">
+          <input id="email" type="email" placeholder="you@example.com" required>
+          <button class="btn small bubble" type="submit">Subscribe</button>
+        </div>
+      </form>
+    </div>
+  </footer>
+
+  <script>
+    // Year
+    document.getElementById('y').textContent = new Date().getFullYear();
+
+    // Reveal on scroll
+    const reveal = new IntersectionObserver((entries)=>{
+      entries.forEach(e=>{
+        if(e.isIntersecting){ e.target.classList.add('reveal-in'); reveal.unobserve(e.target); }
+      });
+    }, {threshold:.12});
+    document.querySelectorAll('.section-reveal').forEach(s=>reveal.observe(s));
+
+    // Active link on scroll
+    const links = [...document.querySelectorAll('.nav a')].filter(a=>a.getAttribute('href').startsWith('#'));
+    const sections = links.map(a=>document.querySelector(a.getAttribute('href')));
+    const spy = new IntersectionObserver((entries)=>{
+      entries.forEach(e=>{
+        const id = '#'+e.target.id;
+        const link = links.find(l=>l.getAttribute('href')===id);
+        if(e.isIntersecting){
+          links.forEach(l=>l.classList.remove('active'));
+          if(link) link.classList.add('active');
+        }
+      });
+    }, {rootMargin:"-60% 0px -35% 0px", threshold:0});
+    sections.forEach(s=> spy.observe(s));
+  </script>
+</body>
+</html>
